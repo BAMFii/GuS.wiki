@@ -30,3 +30,4 @@ Noi vom folosi Git pentru versionarea codului sursa.
 Componentele principale sunt clientul, serverul aplicatiei si serverul de baze de date. Serverul aplicatiei se va conecta la Flick/Instagram, de unde va prelua pozele pentru quiz-uri.
 Baza de date va contine tabele pentru utilizatori, punctajele lor, precum si structura quizurilor, cu tot cu poze.
 In momentul crearii quiz-urilor de catre administrator, se preiau pozele incarcate de pe calculatorul local sau prin Flickr/Instagram si quiz-ul se adauga in baza de date. In momentul in care un client va incepe un joc, testele se vor extrage din baza de date si se vor afisa clientului.
+
