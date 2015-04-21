@@ -41,3 +41,4 @@ Administratorul poate adauga noi quiz-uri sau categorii de quiz-uri, precum muzi
    In momentul crearii quiz-urilor de catre administrator, se preiau pozele incarcate de pe calculatorul local sau prin Flickr/Instagram si quiz-ul se adauga in baza de date. In momentul in care un client va incepe un joc, intrebarile se vor extrage din baza de date si se vor afisa clientului.
 
    Functionalitatile oferite:
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/11159392_952625798095112_704312017_o.jpg?oh=ab47cab11b476d7937c2aa48e8ad8f69&oe=553892E9&__gda__=1429762804_eedf08b05db8151da4202e99fc3d0314)
