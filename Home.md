@@ -33,7 +33,7 @@ Administratorul poate adauga noi quiz-uri sau categorii de quiz-uri, precum muzi
    Componentele principale sunt:
      - clientul
      - serverul aplicatiei
-     - baza de date locala impreuna cu cea de la Instagram/Flickr. 
+     - serverul de baze de date
 
    Serverul aplicatiei se va conecta la Flick/Instagram, de unde va prelua pozele pentru quiz-uri.
    Baza de date va contine tabele pentru utilizatori, punctajele lor, precum si structura quizurilor, cu tot cu poze.
