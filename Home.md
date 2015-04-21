@@ -34,7 +34,8 @@ Administratorul poate adauga noi quiz-uri sau categorii de quiz-uri, precum muzi
      - clientul
      - serverul aplicatiei
      - serverul de baze de date
-
+ 
+   Clientul si serverul vor comunica prin protocolul HTTP.
    Serverul aplicatiei se va conecta la Flick/Instagram, de unde va prelua pozele pentru quiz-uri.
    Baza de date va contine tabele pentru utilizatori, punctajele lor, precum si structura quizurilor, cu tot cu poze.
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t35.0-12/11179825_907772859264514_270702366_o.jpg?oh=9a456b0d947af4655510262c26ecf1d9&oe=553882F8&__gda__=1429752297_fc8ed5ee891b55f0bc2eeaf5a3b5704c)
