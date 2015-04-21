@@ -8,7 +8,7 @@
 
 **DESCRIERE:** 
 
-   Aplicatia Web GuS (Guess the Star) ofera posibilitatea utilizatorilor de a juca quiz-uri, formate din mai multe intrebari unde trebuie sa ghiceasca numele unor celebritati, cu ajutorul imaginilor. Vor exista doua tipuri de utilizatori: autentificati si neautentificati. Cei autentificati vor beneficia de servicii suplimentare, precum un istoric propriu, adaugarea intr-un clasament si posibilitatea de a vorbi intr-un chat cu alti utilizatori. Atat utilizatorii autentificati, cat si cei neautentificati, vor putea vizualiza istoricul altor utilizatori.
+   \tAplicatia Web GuS (Guess the Star) ofera posibilitatea utilizatorilor de a juca quiz-uri, formate din mai multe intrebari unde trebuie sa ghiceasca numele unor celebritati, cu ajutorul imaginilor. Vor exista doua tipuri de utilizatori: autentificati si neautentificati. Cei autentificati vor beneficia de servicii suplimentare, precum un istoric propriu, adaugarea intr-un clasament si posibilitatea de a vorbi intr-un chat cu alti utilizatori. Atat utilizatorii autentificati, cat si cei neautentificati, vor putea vizualiza istoricul altor utilizatori.
 
 **CERINTE**
 
