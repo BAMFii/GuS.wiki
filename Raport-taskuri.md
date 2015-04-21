@@ -1,8 +1,12 @@
-Daniliuc Mihai
-    - creare wiki: Duminica, 19.04.2015
+Toti membrii echipei au contribuit la: componentele arhitecturii aplicatiei, structura bazei de date, wireframe, componentele documentatiei.
+
+    
+Daneliuc Mihai
+    - creare wiki
 
 Ichim Adelina
-    - creare mockup: Joi, 16.04.2015
+    - creare mockup
 
 Nechita Bogdan
-    - schema baza de date: Sapt. 5
+    - diagrame arhitectura, baza de date, use-case
+    - desen "swagon"
