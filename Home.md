@@ -27,7 +27,10 @@ Noi vom folosi Git pentru versionarea codului sursa.
 
 **ARHITECTURA**
 
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/11158833_907775252597608_1981536784_o.jpg?oh=f5cd329bcffc157513f7a370d93e5767&oe=55397D51&__gda__=1429780481_2dc7cf3a8d2b936deb347b6164d8621c)
+
 Componentele principale sunt clientul, serverul aplicatiei si serverul de baze de date. Serverul aplicatiei se va conecta la Flick/Instagram, de unde va prelua pozele pentru quiz-uri.
 Baza de date va contine tabele pentru utilizatori, punctajele lor, precum si structura quizurilor, cu tot cu poze.
-In momentul crearii quiz-urilor de catre administrator, se preiau pozele incarcate de pe calculatorul local sau prin Flickr/Instagram si quiz-ul se adauga in baza de date. In momentul in care un client va incepe un joc, testele se vor extrage din baza de date si se vor afisa clientului.
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t35.0-12/11179825_907772859264514_270702366_o.jpg?oh=9a456b0d947af4655510262c26ecf1d9&oe=553882F8&__gda__=1429752297_fc8ed5ee891b55f0bc2eeaf5a3b5704c)
+In momentul crearii quiz-urilor de catre administrator, se preiau pozele incarcate de pe calculatorul local sau prin Flickr/Instagram si quiz-ul se adauga in baza de date. In momentul in care un client va incepe un joc, intrebarile se vor extrage din baza de date si se vor afisa clientului.
 
