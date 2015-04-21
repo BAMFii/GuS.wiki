@@ -42,3 +42,13 @@ Administratorul poate adauga noi quiz-uri sau categorii de quiz-uri, precum muzi
 
    Functionalitatile oferite:
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/11159392_952625798095112_704312017_o.jpg?oh=ab47cab11b476d7937c2aa48e8ad8f69&oe=553892E9&__gda__=1429762804_eedf08b05db8151da4202e99fc3d0314)
+
+   Etape:
+   - Creare documentatie.
+   - Creare Front-end
+   - Creare baza de date locala si popularea ei
+   - Creare server
+   - Crearea jocului si a functionalitatilor care depind de el
+   - Creare API pentru aplicatie
+   - Creare website de test pentru utilizarea API-ului aplicatiei
+   
