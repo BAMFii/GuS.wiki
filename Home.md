@@ -52,4 +52,15 @@ Administratorul poate adauga noi quiz-uri sau categorii de quiz-uri, precum muzi
    - Crearea jocului si a functionalitatilor care depind de el
    - Creare API pentru aplicatie
    - Creare website de test pentru utilizarea API-ului aplicatiei
+
+**Wireframe:**
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/11183073_907815645926902_788248112_o.jpg?oh=1183b769bf4bdf3c37b84033ab4989e4&oe=553872BA&__gda__=1429761703_a099a40625340c5607a406d8e2ffa417)
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpa1/v/t35.0-12/11167492_907816175926849_603750580_o.jpg?oh=41a70d5a1aeee572acbcd52f9f34f377&oe=5538926C&__gda__=1429762803_da9460593a4622ba4eff4d56f5b943d5)
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/11072005_907816409260159_1862193637_o.jpg?oh=8f387a24a795a80f1c3c1d6e3db4f806&oe=55389F10&__gda__=1429761920_a73adfb32e9a4e3620fb671496c5c9db)
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/11159025_907816555926811_319137372_o.jpg?oh=e8166e59f6e239f7ed1adfb8e2e544ea&oe=5538868D&__gda__=1429757008_b0c81c9645bbeddbfe0c29d83e085bcd)
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xta1/v/t35.0-12/11144651_907816625926804_905142983_o.jpg?oh=3a9705b2921f510ae2cb4b681b5357eb&oe=553984D0&__gda__=1429827791_f19006c25844eab25fdcf8bf6b0b1058)
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpa1/v/t35.0-12/11171445_907816689260131_1070486589_o.jpg?oh=55aaf957c344f1ff3a4953a6ac4db616&oe=55395BCB&__gda__=1429821675_00f63c5c7b3244c3b8bad1de96998951)
+
+
+
    
